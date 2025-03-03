@@ -1,0 +1,14 @@
+# For web scraping
+beautifulsoup4~=4.12.3
+requests~=2.32.3
+
+# For distillation
+nltk~=3.9.1
+
+# For visualization
+matplotlib~=3.9.4
+wordcloud~=1.9.4
+
+# For the progress bar
+tqdm~=4.67.0
+
