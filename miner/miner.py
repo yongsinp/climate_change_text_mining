@@ -167,7 +167,7 @@ class Miner(ABC):
             - A list of Tokens containing the distilled words.
             """
             # Apply standard distillation
-            # The order matters, and the tokens are generators
+            # The order matters and the new tokens are generators, not lists
             if self._remove_punctuation:
                 tokens = remove_punctuation(tokens)
             if self._remove_numbers:
@@ -210,9 +210,9 @@ class WebMiner(Miner):
 
         # Scraping configuration
         scraping_config = self._config.get("scraping")
+        # Request configuration
         self._timeout = scraping_config.get("timeout", 10)
         self._headers = scraping_config.get("headers", {})
-
         # HTML tags to extract
         self._headline_tags = scraping_config.get("headline_tags", ['h1'])
         self._container_tags = scraping_config.get("container_tags", [])
