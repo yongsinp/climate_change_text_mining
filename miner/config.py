@@ -36,7 +36,7 @@ CONFIG = {
         "remove_stopwords": True,
         "words_to_remove": {"blog", "article", "climate", "change", "year"},
         "pos_to_remove": {"RB"},
-        # "regex_to_remove": None,
+        # "regex_to_remove": {},
         # Normalize text for frequency analysis
         "lowercase_words": True,
         "keep_case_for_proper_nouns": True,

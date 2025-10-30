@@ -11,8 +11,8 @@ from wordcloud import WordCloud
 
 class Token(str):
     """
-    A token containing the text and part of speech.
-    It will generally act as a string "text" but has an additional "pos" attribute for the part of speech.
+    A token containing the text and part-of-speech.
+    It will generally act as a string "text" but has an additional "pos" attribute for the part-of-speech.
     Token instances will be represented as "text/pos", and the hash will be based on this representation.
     """
 
